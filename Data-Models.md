@@ -24,11 +24,11 @@
     name: String,
     start: Date,
     end: Date,
-    subscribedUsers: [UserMeetingSubscriptions],
+    subscribedUsers: [UserMeetingSubscription],
 }
 ```
 
-## `UserMeetingSubscriptions` Model
+## `UserMeetingSubscription` Model
 ```javascript
 {
     // Only included if parent is Meeting
