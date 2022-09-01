@@ -25,6 +25,7 @@
     start: Date,
     end: Date,
     subscribedUsers: [UserMeetingSubscription],
+    lockInDate: Date,
 }
 ```
 
