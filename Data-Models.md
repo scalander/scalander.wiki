@@ -14,7 +14,7 @@
 {
     start: Date,
     end: Date,
-    weight: Int,
+    isAbsolute: Bool,
 }
 ```
 
