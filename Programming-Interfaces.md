@@ -22,10 +22,23 @@
 ```javascript
 {
     name: String,
-    start: Date,
-    end: Date,
+    start: Date, // possible RANGE start
+    end: Date, // possible RANGE end
+    proposals: [MeetingTimeProposal],
     subscribedUsers: [UserMeetingSubscription],
-    lockInDate: Date,
+    lockInDate: Date, // after this date, meeting can't be rescheduled
+    
+}
+```
+
+## `MeetingTimeProposal` Model
+```javascript
+{
+    start: Date, // proposed start time
+    end: Date, // proposed end time
+    commitedUsers: [UserMeetingSubscription], // commited users
+    unavailableUsers: [UserMeetingSubscription], // to nag users
+    optimality: int // 0 means the best solution
 }
 ```
 
@@ -40,3 +53,8 @@
     weight: Int,
 }
 ```
+
+# API
+
+## `GET /[thing]/[ID]`
+JSON serialization (flat) of the above. Foreign keys are just another ID.
