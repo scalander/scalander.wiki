@@ -56,7 +56,7 @@
 
 # API
 
-## `things`s
+## `thing`s
 - `user`
 - `commitment`
 - `meeting`
