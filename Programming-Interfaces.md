@@ -56,5 +56,22 @@
 
 # API
 
+## `things`s
+- `user`
+- `commitment`
+- `meeting`
+- `proposal`
+- `attendee`
+- `attendance`
+
+## `POST /[thing]/[ID]`
+Input is JSON serialization (flat) of the above. Foreign keys are just another ID. Returns id in `Location` header.
+
 ## `GET /[thing]/[ID]`
 JSON serialization (flat) of the above. Foreign keys are just another ID.
+
+## `PUT /[thing]/[ID]`
+JSON serialization (flat) of the above. Foreign keys are just another ID. Returns 204
+
+## `DELETE /[thing]/[ID]`
+Does not cascade. Returns 204
