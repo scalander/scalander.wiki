@@ -63,6 +63,7 @@
 - `proposal`
 - `attendee`
 - `attendance`
+- `ics` (GET only, uses meeting id)
 
 ## `POST /[thing]/[ID]`
 Input is JSON serialization (flat) of the above. Foreign keys are just another ID. Returns id in `Location` header.
