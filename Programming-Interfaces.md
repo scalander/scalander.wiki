@@ -50,7 +50,7 @@
     // Only included if parent is User
     meeting: Meeting,
     isCritical: Bool,
-    weight: Int,
+    weight: Int, // GREATER WEIGHT GIVES THE USER A HIGHER PRIORITY
 }
 ```
 
