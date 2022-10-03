@@ -65,14 +65,14 @@
 - `attendance`
 - `ics` (GET only, uses meeting id)
 
-## `POST /[thing]/[ID]`
+## `POST /api/[thing]/[ID]`
 Input is JSON serialization (flat) of the above. Foreign keys are just another ID. Returns id in `Location` header.
 
-## `GET /[thing]/[ID]`
+## `GET /api/[thing]/[ID]`
 JSON serialization (flat) of the above. Foreign keys are just another ID.
 
-## `PUT /[thing]/[ID]`
+## `PUT /api/[thing]/[ID]`
 JSON serialization (flat) of the above. Foreign keys are just another ID. Returns 204
 
-## `DELETE /[thing]/[ID]`
+## `DELETE /api/[thing]/[ID]`
 Does not cascade. Returns 204
