@@ -63,7 +63,8 @@
 - `proposal`
 - `attendee`
 - `attendance`
-- `ics` (GET only, uses meeting id)
+- `ics` (`GET` only, uses meeting id)
+- `freebusy` (`GET` only, uses user id, JWT in `Authorization` header using `Bearer` type)
 
 ## `POST /api/[thing]/[ID]`
 Input is JSON serialization (flat) of the above. Foreign keys are just another ID. Returns id in `Location` header.
