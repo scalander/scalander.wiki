@@ -17,7 +17,7 @@ docker-compose -f docker-compose.debug.yml up
 
 We will bind to your `localhost:8080` and `localhost:8082` for the frontend and backend respectively.
 
-We /should/ have provisioned the correct volumes such that the Docker containers should be effectively transparent. However, if you are interested in messing with the actual containers, you can issue a variant of 
+We _should_ have provisioned the correct volumes such that the Docker containers should be effectively transparent (i.e. just apply the operations, include Django ones, outside). However, if you are interested in messing with the actual containers, you can issue a variant of 
 
 ```bash
 docker exec -it [name] /bin/bash
