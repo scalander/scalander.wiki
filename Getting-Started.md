@@ -1,0 +1,20 @@
+# Getting Started with Debug
+We assume that you have a copy of Docker installed. If not, [do that](https://docs.docker.com/get-docker/).
+
+The newer Docker versions come with Compose. Therefore, there's only really one command you need to issue to have anything and everything work all at once.
+
+Navigate to the root of this project; then:
+
+```bash
+docker-compose -f docker-compose.debug.yml up
+```
+
+We will bind to your `localhost:8080` and `localhost:8082` for the frontend and backend respectively.
+
+We /should/ have provisioned the correct volumes such that the Docker containers should be effectively transparent. However, if you are interested in messing with the actual containers, you can issue a variant of 
+
+```bash
+docker exec -it [name] /bin/bash
+```
+
+where, `[name]` is either `scalander-{frontend,backend}-[something]` depending on your systems. Check the Compose logs to know what your containers are named.
