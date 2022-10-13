@@ -1,9 +1,15 @@
 # Getting Started with Debug
 We assume that you have a copy of Docker installed. If not, [do that](https://docs.docker.com/get-docker/).
 
-The newer Docker versions come with Compose. Therefore, there's only really one command you need to issue to have anything and everything work all at once.
+The newer Docker versions come with Compose. Therefore, there's only really two commands you need to issue to have anything and everything work all at 
 
 Navigate to the root of this project; then:
+
+```bash
+touch backend/db.sqlite3
+````
+
+this creates an empty file in place of the database, so that the Docker container knows where to attach. Lastly,
 
 ```bash
 docker-compose -f docker-compose.debug.yml up
