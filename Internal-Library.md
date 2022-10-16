@@ -2,7 +2,7 @@ The internal library is exposed to the entire Django backend to perform specific
 
 Except for `api_app`, which is the REST implementation, every other folder in [`/backend`](https://github.com/scalander/scalander/tree/main/backend) is a module in this internal library. Usually, a folder will contain Python files, which each (officially) expose a single function which is called to perform specific tasks. They are documented below.
 
-# `google_api.get_freebusy.get_freebusy(query_min, query_max, auth_code)`
+# `google_api.get_freebusy.get_freebusy`
 Gets the freebusy status of a user's calendars.
 
 ## Arguments
@@ -13,5 +13,5 @@ Gets the freebusy status of a user's calendars.
 ## Returns
 TODO
 
-# `scheduling.scheduling.schedule(blocks, meetingLength, meetingLockInDate, attendees, minChunks, timeIncrement, meetingName=" ")`
+# `scheduling.scheduling.schedule`
 TODO
