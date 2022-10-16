@@ -24,7 +24,7 @@
     name: String,
     start: Date, // possible RANGE start
     end: Date, // possible RANGE end
-    proposals: [MeetingTimeProposal], // final proposal is the one that has the least optimality value
+    proposals: [MeetingTimeProposal],
     subscribedUsers: [UserMeetingSubscription],
     lockInDate: Date, // after this date, meeting can't be rescheduled
     
@@ -38,7 +38,7 @@
     end: Date, // proposed end time
     commitedUsers: [UserMeetingSubscription], // commited users
     unavailableUsers: [UserMeetingSubscription], // to nag users
-    optimality: int // 0 means the best solution
+    optimality: int // higher means a better solution
 }
 ```
 
