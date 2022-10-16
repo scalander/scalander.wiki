@@ -1,0 +1,25 @@
+The internal library is exposed to the entire Django backend to perform specific subtasks. This is *not* going to be useful outside of it. For examples of where it is used, check out [the implementation of the internal API](https://github.com/scalander/scalander/blob/e76f7a02eda9ac23e70f16ac79ba9616c1d947ae/backend/api_app/views.py#L5) which calls the library profusely.
+
+Except for `api_app`, which is the REST implementation, every other folder in [`/backend`](https://github.com/scalander/scalander/tree/main/backend) is a module in this internal library. Usually, a folder will contain Python files, which each (officially) expose a single function which is called to perform specific tasks. They are documented below.
+
+# `google_api.get_freebusy`
+Exposes
+- `google_api.get_freebusy.get_freebusy`
+
+## `google_api.get_freebusy.get_freebusy(query_min, query_max, auth_code)`
+Gets the freebusy status of a user's calendars.
+
+### Arguments
+- `query_min`: `datetime.date` - the start date to begin search from
+- `query_max`: `datetime.date` - the end date to end search from
+- `auth_code`: `str` - a live, authenticated OAuth2 consent code 
+
+### Returns
+TODO
+
+# `scheduling.scheduling`
+Exposes
+- `scheduling.scheduling.schedule`
+
+## `scheduling.scheduling.schedule(blocks, meetingLength, meetingLockInDate, attendees, minChunks, timeIncrement, meetingName=" ")`
+TODO
