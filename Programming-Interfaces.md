@@ -4,6 +4,7 @@
 ```javascript
 {
     name: String,
+    email: String,
     commitments: [Commitments],
     meetingSubscriptions: [UserMeetingSubscription],
 }
