@@ -47,7 +47,10 @@
 ```javascript
 {
     // Only included if parent is Meeting
-    user: User,
+    user: User, // Automatically generated; not accepted as a param for a POST creation
+                // request.
+                // To associate UserMeetingSubscription with a `User`, add it to
+                // the user's meetingSubscriptions field.
     // Only included if parent is User
     meeting: Meeting,
 
