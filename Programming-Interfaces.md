@@ -4,7 +4,7 @@
 ```javascript
 {
     name: String,
-    email: String,
+    emails: String, // PLURAL?? not going to question it but its plural.
     commitments: [Commitments],
     meetingSubscriptions: [UserMeetingSubscription],
 }
