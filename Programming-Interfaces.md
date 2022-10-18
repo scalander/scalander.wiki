@@ -73,7 +73,7 @@
 - `many-commitments` (`POST` only, takes list of `Commitment`s)
 
 ## `POST /api/[thing]/[ID]`
-Input is JSON serialization (flat) of the above. Foreign keys are just another ID. Returns id in `Location` header.
+Input is JSON serialization (flat) of the above. Foreign keys are just another ID. Returns id in JSON response.
 
 ## `GET /api/[thing]/[ID]`
 JSON serialization (flat) of the above. Foreign keys are just another ID.
