@@ -25,6 +25,7 @@
     name: String,
     start: Date, // possible RANGE start
     end: Date, // possible RANGE end
+    length: Int, // length in minutes
     proposals: [MeetingTimeProposal],
     subscribedUsers: [UserMeetingSubscription],
     lockInDate: Date, // after this date, meeting can't be rescheduled
