@@ -21,7 +21,7 @@ Reformats each chunk in the list gotten from  from a list to a dictionary.
 
 ### Parameters
 - `blocks`: `[Block]`
--- `Block`: `{"start": datetime.date, "end": datetime.date}`
+&nbsp;&nbsp;&nbsp;&nbsp;- `Block`: `{"start": datetime.date, "end": datetime.date}`
 - `meetingLength`
 - `meetingLockInDate`
 - `attendees`
