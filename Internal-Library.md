@@ -20,7 +20,8 @@ TODO
 Reformats each chunk in the list gotten from  from a list to a dictionary.
 
 ### Parameters
-- `blocks`: [Block]
+- `blocks`: `[Block]`
+-- `Block`: `{"start": datetime.date, "end": datetime.date}`
 - `meetingLength`
 - `meetingLockInDate`
 - `attendees`
