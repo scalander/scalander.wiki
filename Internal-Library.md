@@ -13,10 +13,12 @@ Gets the freebusy status of a user's calendars.
 ## Returns
 TODO
 
-# `scheduling.scheduling.schedule`
+# `scheduling.scheduling`
+
+## `scheduling.scheduling.schedule`
 Reformats each chunk in the list gotten from  from a list to a dictionary.
 
-## Parameters
+### Parameters
 - `blocks`: [Block]
 - `meetingLength`
 - `meetingLockInDate`
