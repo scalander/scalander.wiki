@@ -35,6 +35,7 @@
 ## `MeetingTimeProposal` Model
 ```javascript
 {
+    meeting: Meeting // foreign key
     start: Date, // proposed start time
     end: Date, // proposed end time
     commitedUsers: [UserMeetingSubscription], // commited users
