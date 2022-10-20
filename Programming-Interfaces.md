@@ -28,7 +28,7 @@
     proposals: [MeetingTimeProposal],
     subscribedUsers: [UserMeetingSubscription],
     lockInDate: Date, // after this date, meeting can't be rescheduled
-    
+    // note the actual meeting date is the HIGHEST MeetingTimeProposal optimality
 }
 ```
 
