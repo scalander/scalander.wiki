@@ -46,4 +46,4 @@ Reduce the amount of 'chunks' or proposed time ranges based on which ones had th
 * `meetingName`: `str` - name of the meeting (defaults to " ")
 
 ### Outputs
-* `[[datetime.date, datetime.date, [int], [int]]]` - a list of 'chunks' (arrays with index 0 corresponding to the start date of the proposed time range, index 1 corresponding to the end date, index 2 corresponding the a list of indexes of the `MeetingAttendee`(s) in `attendees` who are able to attend the meeting, and index 3 being the opposite)
+* `[[datetime.date, datetime.date, [int], [int]]]` - a list of 'chunks' (arrays with index 0 corresponding to the start date of the proposed time range, index 1 corresponding to the end date, index 2 corresponding a list of indexes of the `MeetingAttendee`(s) in `attendees` who are able to attend the meeting, and index 3 being the opposite: those who are not able to attend)
