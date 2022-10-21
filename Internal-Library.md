@@ -17,7 +17,7 @@ TODO
 
 
 ## `scheduling.scheduling.schedule`
-Reformats each chunk in the list gotten from scheduling.scheduling.reduce_chunks to a dictionary
+Reformats each chunk in the list gotten from scheduling.scheduling.reduce_chunks to a dictionary.
 
 ### Parameters
 * `blocks`: `[Block]` - a list of blocks to generate potential meetings within
@@ -30,4 +30,4 @@ Reformats each chunk in the list gotten from scheduling.scheduling.reduce_chunks
 * `meetingName`: `str` - name of the meeting
 
 ### Outputs
-
+* `[{"start": datetime.date, "end": datetime.date, "can": [int], "cannot": [int]}]` - a list of dictionaries where "start" and "end" are the start and end time of the proposed time range, and "can" is a list of indexes of the `MeetingAttendees` in `attendees` who are able to attend the meeting in the proposed time range ("cannot" being the opposite)
