@@ -25,7 +25,9 @@ Reformats each chunk in the list gotten from scheduling.scheduling.reduce_chunks
 * `meetingLength`: `int` - length of the meeting in minutes
 * `meetingLockInDate`: `datetime.date` - the date the meeting is locked in and emails are sent to participants
 * `attendees`: `[MeetingAttendee]` - list of meeting attendees
-    * `MeetingAttendee`: `
-* `minChunks`:
-* `timeIncrement`:
-* `meetingName`:
+* `minChunks`: `int` - maximum separate result ranges
+* `timeIncrement`: `int` - time increment between generated time tests in minutes (5 recommended)
+* `meetingName`: `str` - name of the meeting
+
+### Outputs
+
