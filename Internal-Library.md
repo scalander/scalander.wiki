@@ -27,7 +27,23 @@ Reformats each chunk in the list gotten from scheduling.scheduling.reduce_chunks
 * `attendees`: `[MeetingAttendee]` - list of meeting attendees
 * `minChunks`: `int` - maximum separate result ranges
 * `timeIncrement`: `int` - time increment between generated time tests in minutes (5 recommended)
-* `meetingName`: `str` - name of the meeting
+* `meetingName`: `str` - name of the meeting (defaults to " ")
 
 ### Outputs
-* `[{"start": datetime.date, "end": datetime.date, "can": [int], "cannot": [int]}]` - a list of dictionaries where "start" and "end" are the start and end time of the proposed time range, and "can" is a list of indexes of the `MeetingAttendees` in `attendees` who are able to attend the meeting in the proposed time range ("cannot" being the opposite)
+* `[{"start": datetime.date, "end": datetime.date, "can": [int], "cannot": [int]}]` - a list of dictionaries where "start" and "end" are the start and end time of the proposed time range, and "can" is a list of indexes of the `MeetingAttendee`(s) in `attendees` who are able to attend the meeting in the proposed time range ("cannot" being the opposite)
+
+## `scheduling.scheduling.reduce_chunks`
+Reduce the amount of 'chunks' or proposed time ranges based on which ones had the greatest amount of weight (based on the weight of those attending) by firstly removing all options which did not have all critical attendees, then repeatedly removing the time with the lowest weight.
+
+### Parameters
+* `blocks`: `[Block]` - a list of blocks to generate potential meetings within
+    * `Block`: `{start: datetime.date, end: datetime.date}` - a simple class with a start and an end time
+* `meetingLength`: `int` - length of the meeting in minutes
+* `meetingLockInDate`: `datetime.date` - the date the meeting is locked in and emails are sent to participants
+* `attendees`: `[MeetingAttendee]` - list of meeting attendees
+* `minChunks`: `int` - maximum separate result ranges
+* `timeIncrement`: `int` - time increment between generated time tests in minutes (5 recommended)
+* `meetingName`: `str` - name of the meeting (defaults to " ")
+
+### Outputs
+* `[[datetime.date, datetime.date, [int], [int]]]` - a list of 'chunks' or arrays with index 0 corresponding to the start date of the proposed time range, index 1 corresponding to the end date, index 2 corresponding the a list of indexes of the `MeetingAttendee`(s) in `attendees` who are able to attend the meeting, and index 3 being the opposite
