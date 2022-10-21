@@ -33,7 +33,7 @@ Reformats each chunk in the list gotten from scheduling.scheduling.reduce_chunks
 * `[{"start": datetime.date, "end": datetime.date, "can": [int], "cannot": [int]}]` - a list of dictionaries where "start" and "end" are the start and end time of the proposed time range, and "can" is a list of indexes of the `MeetingAttendee`(s) in `attendees` who are able to attend the meeting in the proposed time range ("cannot" being the opposite)
 
 ## `scheduling.scheduling.reduce_chunks`
-Reduce the amount of 'chunks' or proposed time ranges based on which ones had the greatest amount of weight (based on the weight of those attending) by firstly removing all options which did not have all critical attendees, then repeatedly removing the time with the lowest weight.
+Reduces the amount of 'chunks' or proposed time ranges based on which ones had the greatest amount of weight (based on the weight of those attending) by firstly removing all options which did not have all critical attendees, then repeatedly removing the time with the lowest weight.
 
 ### Parameters
 * `blocks`: `[Block]` - a list of blocks to generate potential meetings within
