@@ -17,14 +17,15 @@ TODO
 
 
 ## `scheduling.scheduling.schedule`
-Reformats each chunk in the list gotten from  from a list to a dictionary.
+Reformats each chunk in the list gotten from scheduling.scheduling.reduce_chunks to a dictionary
 
 ### Parameters
-- `blocks`: `[Block]`
--     `Block`: `{"start": datetime.date, "end": datetime.date}`
-- `meetingLength`
-- `meetingLockInDate`
-- `attendees`
-- `minChunks`
-- `timeIncrement`
-- `meetingName`
+* `blocks`: `[Block]` - a list of blocks to generate potential meetings within
+    * `Block`: `{start: datetime.date, end: datetime.date}` - a simple class with a start and an end time
+* `meetingLength`: `int` - length of the meeting in minutes
+* `meetingLockInDate`: `datetime.date` - the date the meeting is locked in and emails are sent to participants
+* `attendees`: `[MeetingAttendee]` - list of meeting attendees
+    * `MeetingAttendee`: `
+* `minChunks`:
+* `timeIncrement`:
+* `meetingName`:
