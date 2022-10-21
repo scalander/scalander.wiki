@@ -13,7 +13,7 @@ Gets the freebusy status of a user's calendars.
 ## Returns
 TODO
 
-# `scheduling.scheduling`
+# `scheduling.scheduling`(needs to be updated - there were a lot of changes)
 
 
 ## `scheduling.scheduling.schedule`
