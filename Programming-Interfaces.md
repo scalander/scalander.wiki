@@ -48,14 +48,8 @@
 ## `UserMeetingSubscription` Model 
 ```javascript
 {
-    // Only included if parent is Meeting
-    user: User, // Automatically generated; not accepted as a param for a POST creation
-                // request.
-                // To associate UserMeetingSubscription with a `User`, add it to
-                // the user's meetingSubscriptions field.
-    // Only included if parent is User
+    user: User,
     meeting: Meeting,
-
     isCritical: Bool,
     weight: Int, // GREATER WEIGHT GIVES THE USER A HIGHER PRIORITY
 }
