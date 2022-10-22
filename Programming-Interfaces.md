@@ -68,8 +68,8 @@
 - `commitment`
 - `meeting`
 - `proposal`
-- `attendee`
-- `attendance` (DEPRECATED)
+- `attendee`  (DEPRECATED)
+- `attendance`
 - `ics` (`GET` only, uses meeting id)
 - `freebusy` (`GET` only, uses user id, JWT in `Authorization` header using `Bearer` type)
 - `many-commitments` (`POST` only, takes list of `Commitment`s)
