@@ -17,7 +17,7 @@ And that:
 - your `backend/` folder has a `.env` in it with the right `.env`
 
 # Break!
-Note if there is uncommitted database migrations. If there is, please *please* _*please*_ mock it using your local `sqlite3` before pushing to production. Migrations sometimes cause data loss (though Django is usually pretty good about telling you that when needed) so you want to know what you are doing.
+Note if there is unapplied database migrations. If there is, please *please* _*please*_ mock it using your local `sqlite3` before pushing to production. Migrations sometimes cause data loss (though Django is usually pretty good about telling you that when needed) so you want to know what you are doing.
 
 If there is migrations (i.e. `backend/api_app/migrations` has commits since last release), follow the instructions below to migrate the production database. If not, skip to `Deploying Backend`.
 
@@ -36,4 +36,16 @@ Great. Wait 10 minutes for changes to deploy. We will now use Django's built-in 
 6. Pray to your deity of choice and run `docker compose exec backend python manage.py migrate`
 7. Head back to `backend/backend/settings.py`. Find `PRODUCTION_DB_OVERRIDE = True`, and change that to `PRODUCTION_DB_OVERRIDE = False`
 
+# Backend Deployment
+Assuming you have the authentication stuff done already (see way above), and an `.env` in place, you can deploy the backend to production by executing, in the `backend` folder:
 
+```sh
+gcloud app deploy
+```
+
+# Frontend Deployment
+You can deploy the frontend to production by executing, in the `frontend` folder:
+
+```sh
+vercel . --prod
+```
