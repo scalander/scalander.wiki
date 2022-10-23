@@ -37,6 +37,8 @@ Great. Wait 10 minutes for changes to deploy. We will now use Django's built-in 
 6. Pray to your deity of choice and run `docker compose exec backend python manage.py migrate`
 7. Head back to `backend/backend/settings.py`. Find `PRODUCTION_DB_OVERRIDE = True`, and change that to `PRODUCTION_DB_OVERRIDE = False`
 
+Follow instructions below for backend deployment. Once you have tested the backend deployment on `api.scalander.com` and confirmed that it passes, probably good to change the DNS back so users can actually use the thing.
+
 # Backend Deployment
 Assuming you have the authentication stuff done already (see way above), and an `.env` in place, you can deploy the backend to production by executing, in the `backend` folder:
 
