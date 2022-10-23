@@ -8,7 +8,7 @@
 
     // the following are fake properties that can't be POST or PUT'd but
     // are returned on GET. IDs only.
-    subscriptions: [UserMeetingSubscription]
+    subscriptions: [UUID(UserMeetingSubscription)]
 }
 ```
 
@@ -33,8 +33,9 @@
 
     // the following are fake properties that can't be POST or PUT'd but
     // are returned on GET. IDs only.
-    proposals: [MeetingTimeProposal], // proposal
-    subscribedUsers: [UserMeetingSubscription],
+    proposals: [MeetingTimeProposal], // NOTE! proposals are actually fetched
+                                      // instead of being cached for UUID
+    subscribedUsers: [UUID(UserMeetingSubscription)],
 }
 ```
 
@@ -44,8 +45,8 @@
     meeting: Meeting // foreign key
     start: Date, // proposed start time
     end: Date, // proposed end time
-    commitedUsers: [UserMeetingSubscription], // commited users
-    unavailableUsers: [UserMeetingSubscription], // to nag users
+    commitedUsers: [UUID(UserMeetingSubscription)], // commited users
+    unavailableUsers: [UUID(UserMeetingSubscription)], // to nag users
     optimality: int // higher means a better solution
 }
 ```
@@ -53,8 +54,8 @@
 ## `UserMeetingSubscription` Model 
 ```javascript
 {
-    user: User,
-    meeting: Meeting,
+    user: UUID(User),
+    meeting: UUID(Meeting),
     isCritical: Bool,
     weight: Int, // GREATER WEIGHT GIVES THE USER A HIGHER PRIORITY
 }
