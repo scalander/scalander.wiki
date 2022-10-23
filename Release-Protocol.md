@@ -10,7 +10,8 @@ We hope to have a release engineering pipeline and CI/CD soon (by the end of thi
 Are you authorized? If not, reach out. We will assume you are "authorized"; this means that:
 - `vercel login`
 - `gcloud auth application-default login` or `gcloud init`
-both returns good/logged in. 
+
+both returns good/logged in to our `scalander` service account.
 
 And that:
 - you know how to control the Scalander DNS.
