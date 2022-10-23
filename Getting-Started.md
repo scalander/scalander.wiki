@@ -12,7 +12,7 @@ touch backend/db.sqlite3
 this creates an empty file in place of the database, so that the Docker container knows where to attach. Lastly,
 
 ```bash
-docker compose -f docker-compose.debug.yml up
+docker compose up -d
 ```
 
 We will bind to your `localhost:8080` and `localhost:8082` for the frontend and backend respectively.
