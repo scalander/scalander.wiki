@@ -1,5 +1,5 @@
 # Service Orchestration 
-* Frontend 8080
+* Frontend: 8080
 * Storage: 8082
 
 # Data Models
