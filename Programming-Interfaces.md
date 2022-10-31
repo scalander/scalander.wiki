@@ -1,3 +1,7 @@
+# Service Orchestration 
+* Frontend 8080
+* Storage: 8082
+
 # Data Models
 
 ## `User` Model
