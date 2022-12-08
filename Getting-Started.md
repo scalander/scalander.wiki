@@ -1,37 +1,30 @@
 # Getting Started with Debug
-We assume that you have a copy of Docker installed. If not, [do that](https://docs.docker.com/get-docker/).
+We assume that you have a copy of Docker installed. If not, [do that](https://docs.docker.com/get-docker/). 
 
-The newer Docker versions come with Compose. Therefore, there's only really two commands you need to issue to have anything and everything work all at 
+# Secrets
+After following the instructions to get secret provisioning (see the README), [install `git-secret`](https://git-secret.io/installation). Ensure that the key you shared with us for the secrets is installed on your development machine.
 
-Navigate to the root of this project; then:
-
-```bash
-touch backend/db.sqlite3
-````
-
-this creates an empty file in place of the database, so that the Docker container knows where to attach. Lastly,
+Then, execute:
 
 ```bash
-docker compose up -d
+git secret reveal
 ```
 
-We will bind to your `localhost:8080` and `localhost:8082` for the frontend and backend respectively.
+to automatically reveal all of the needed secrets.
 
-We _should_ have provisioned the correct volumes such that the Docker containers should be effectively transparent (i.e. just apply the operations, include Django ones, outside).
+# Database initialization
+In the repository, run:
 
-Last two steps before you are good to go. Once the system is up and loaded (docker is up), you need to provision your own database. Issue the following commands (again, still in the project folder) to do so. 
-
-```bash
-docker compose exec backend python manage.py makemigrations
 ```
-```bash
-docker compose exec backend python manage.py migrate
+make init
 ```
 
-If you are interested in messing with the actual containers, you can issue a variant of 
+to run initial system tests and set up all containers + development databases.
 
-```bash
-docker exec -it [name] /bin/bash
-```
+# Daily use
+We use `make` to orchestrate on all of the tasks you work on in this module. 
 
-where, `[name]` is either `scalander-{frontend,backend}-[something]` depending on your systems. Check the Compose logs to know what your containers are named.
+1. to start development after `make start`
+2. to restart development tool `make restart`
+3. to run the test suite `make test`
+4. to drop into a shell? `make backendshell` and `make frontendshell`
