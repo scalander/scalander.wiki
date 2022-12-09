@@ -24,7 +24,7 @@ to run initial system tests and set up all containers + development databases.
 # Daily use
 We use `make` to orchestrate on all of the tasks you work on in this module. 
 
-1. to start development after `make start`
-2. to restart development tool `make restart`
+1. to start development services `make start`
+2. to restart development services `make restart`
 3. to run the test suite `make test`
 4. to drop into a shell? `make backendshell` and `make frontendshell`
